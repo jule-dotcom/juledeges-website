@@ -178,6 +178,8 @@ label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:500}
 input,textarea{font:400 16px var(--sans);color:var(--ink);background:#fff;border:1px solid var(--ink);border-radius:2px;padding:12px 14px;min-height:48px}
 textarea{min-height:120px;resize:vertical}
 .note{display:none;font-size:15px;color:var(--green)}
+.tally-wrap{max-width:560px;width:100%}
+.tally-wrap iframe{display:block;width:100%;border:0}
 .note.on{display:block}
 
 /* bottom */
@@ -471,10 +473,10 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <p>GitHub is certified under the EU-U.S. Data Privacy Framework, which covers the transfer of data to the USA (Art. 45 GDPR). The domain juledeges.com is registered with GoDaddy.</p>
 
 <h2>3. No cookies, no tracking</h2>
-<p>This website sets no cookies and uses no analytics or tracking tools. Fonts, images and the video are served from this website's own server; no data is sent to third parties when they load.</p>
+<p>This website sets no cookies and uses no analytics or tracking tools. Fonts, images and the video are served from this website's own server; no data is sent to third parties when they load. The only external content is the contact form (see section 4).</p>
 
 <h2>4. Contact form and Academy waitlist</h2>
-<p>If you use the contact form or join the Academy waitlist, the data you enter (name, e-mail address and your message) is processed to answer your request or to inform you about the Academy. The forms are provided by Tally BV, Ghent, Belgium, which stores the data in the EU on my behalf under a data processing agreement.</p>
+<p>If you use the contact form or join the Academy waitlist, the data you enter (name, e-mail address and your message) is processed to answer your request or to inform you about the Academy. The forms are provided by Tally BV, Ghent, Belgium, which stores the data in the EU on my behalf under a data processing agreement. When you open the contact page, the form is loaded from Tally's servers, which receive your IP address and browser information for that purpose.</p>
 <p>Legal basis: for enquiries, Art. 6(1)(b) GDPR (steps prior to a contract) and Art. 6(1)(f) GDPR (answering your request); for the waitlist, your consent under Art. 6(1)(a) GDPR, which you can withdraw at any time. I delete the data once your request has been dealt with or once you leave the waitlist, unless statutory retention periods apply.</p>
 
 <h2>5. Contact by e-mail or phone</h2>
@@ -501,12 +503,7 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <div data-page="contact">
 <section class="sec"><div class="wrap two">
 <div class="stack g24"><span class="mono">Contact</span><h1 style="font-size:clamp(36px,4.4vw,60px)">Let's talk.</h1><p class="lead">Tell me how I can help.</p></div>
-<form class="mock" data-mock>
-<label for="c-name">Name<input id="c-name" type="text" autocomplete="name"></label>
-<label for="c-mail">Work email<input id="c-mail" type="email" autocomplete="email"></label>
-<label for="c-msg">What's on your mind?<textarea id="c-msg" placeholder="A change that won't stick, an event you're planning, an idea you'd like to test…"></textarea></label>
-<button class="btn ink" type="submit" style="align-self:flex-start">Send</button><span class="note" role="status">Mockup only: nothing was sent.</span>
-</form>
+<div class="tally-wrap"><iframe data-tally-src="https://tally.so/embed/ladlOV?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="460" frameborder="0" marginheight="0" marginwidth="0" title="Let's talk"></iframe></div>
 </div></section>
 </div>
 
@@ -582,6 +579,7 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
     dots.forEach(function(d,i){bind(d,i,d);});
     paint();
   }
+  (function(){var d=document,w="https://tally.so/widgets/embed.js",v=function(){if(typeof Tally!=="undefined"){Tally.loadEmbeds();}else{d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function(e){e.src=e.dataset.tallySrc;});}};if(typeof Tally!=="undefined"){v();}else if(!d.querySelector('script[src="'+w+'"]')){var sc=d.createElement("script");sc.src=w;sc.onload=v;sc.onerror=v;d.body.appendChild(sc);}})();
   [].forEach.call(document.querySelectorAll('form[data-mock]'),function(f){f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.note').classList.add('on');});});
 })();
 </script>
