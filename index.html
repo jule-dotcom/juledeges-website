@@ -331,7 +331,7 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <span class="mono">AI Academy for HR and L&amp;D</span>
 <h2>Build your own AI coaches and learning agents.</h2>
 <p class="lead">Download the free canvas to plan your first one, or register your interest in the first cohort, starting March 2027.</p>
-<a class="more" href="#academy">Go to the Academy<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+<a class="more" href="https://whats-next-canvas.vercel.app/">Go to the Academy<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
 </div>
 <div class="stack g24">
 <span class="mono">Rooted in science</span>
@@ -393,22 +393,11 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <section class="sec line"><div class="wrap three">
 <div class="card"><span class="mono">Consulting</span><h3>Building AI agents for HR, learning &amp; coaching</h3><p>Hands-on support to design AI agents and coaches for HR, P&amp;C and L&amp;D: from purpose and conversation design to testing and rollout.</p><span class="mono for">For HR, People &amp; Culture and L&amp;D</span></div>
 <div class="card"><span class="mono">Sparring</span><h3>AI operating model</h3><p>Modular sparring for leadership teams on redesigning work, roles, processes and skills for AI.</p><span class="mono for">For senior executives and division heads</span></div>
-<div class="card"><span class="mono">Academy</span><h3>AI Academy for HR and L&amp;D</h3><p>Start with the free AI Coaching &amp; Learning Canvas, or join the first 8-week cohort in March 2027 and build your own AI coach or learning agent.</p><a class="more for" href="#academy">Go to the Academy<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a></div>
+<div class="card"><span class="mono">Academy</span><h3>AI Academy for HR and L&amp;D</h3><p>Start with the free AI Coaching &amp; Learning Canvas, or join the first 8-week cohort in March 2027 and build your own AI coach or learning agent.</p><a class="more for" href="https://whats-next-canvas.vercel.app/">Go to the Academy<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a></div>
 </div></section>
-<section class="sec soft"><div class="wrap stack g24">
-<span class="mono">My position</span>
-<p class="quote">Launches are easy. Adoption is hard. Design for the second.</p>
-</div></section>
-</div>
-
-<!-- ACADEMY -->
-<div data-page="academy">
-<section class="sec"><div class="wrap stack g24" style="max-width:none">
-<span class="mono"><a href="#ai-learning-design" style="color:inherit">AI in HR, Learning &amp; Coaching</a> · AI Academy for HR and L&amp;D</span>
-<h1 style="font-size:clamp(36px,4.4vw,60px);max-width:900px">AI in HR and learning that people actually use.</h1>
-<p class="lead">For HR, L&amp;D and People &amp; Culture teams who want to design AI themselves, not just buy it. Whether you are looking for the right first use case or have built agents that people don't use yet.</p>
-</div></section>
-<section class="sec line"><div class="wrap two">
+<section class="sec line" id="academy"><div class="wrap stack g32">
+<div class="stack g16" style="max-width:860px"><span class="mono">AI Academy for HR and L&amp;D</span><h2>Design AI yourself, not just buy it.</h2><p class="lead">For HR, L&amp;D and People &amp; Culture teams. Whether you are looking for the right first use case or have built agents that people don't use yet.</p></div>
+<div class="two">
 <div class="card"><span class="mono">01 · Free download</span><h3>The AI Coaching &amp; Learning Canvas</h3>
 <p>Go from a first idea to a clear use case for an AI coach or learning companion in 60 to 90 minutes. With a guide, sent to you by e-mail.</p>
 <ul style="list-style:none;padding:0;margin:6px 0 0;border-bottom:1px solid var(--line)">
@@ -426,6 +415,10 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <div class="item"><span class="mono">Certificate</span><span>Certified AI Experience Designer</span></div>
 </div>
 <a class="more" href="https://whats-next-canvas.vercel.app/" style="margin-top:6px">Register your interest<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a></div>
+</div></div></section>
+<section class="sec soft"><div class="wrap stack g24">
+<span class="mono">My position</span>
+<p class="quote">Launches are easy. Adoption is hard. Design for the second.</p>
 </div></section>
 </div>
 
@@ -588,6 +581,7 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
     var h=(location.hash||'').replace('#','');
     var anchor=null;
     if(h==='offers'){anchor=h;h='home';}
+    if(h==='academy'){anchor=h;h='ai-learning-design';}
     if(names.indexOf(h)<0)h='home';
     pages.forEach(function(p){p.classList.toggle('on',p.getAttribute('data-page')===h);});
     [].forEach.call(nav.querySelectorAll('a'),function(a){
