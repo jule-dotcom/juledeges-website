@@ -178,8 +178,26 @@ label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:500}
 input,textarea{font:400 16px var(--sans);color:var(--ink);background:#fff;border:1px solid var(--ink);border-radius:2px;padding:12px 14px;min-height:48px}
 textarea{min-height:120px;resize:vertical}
 .note{display:none;font-size:15px;color:var(--green)}
-.tally-wrap{max-width:560px;width:100%}
-.tally-wrap iframe{display:block;width:100%;border:0}
+.brevo-lt.sib-form{background:transparent!important;padding:0!important;text-align:left!important;font-family:var(--sans)!important;max-width:560px;width:100%}
+.brevo-lt .sib-form-container,.brevo-lt #sib-container{max-width:none!important;padding:0!important;border:0!important;background:transparent!important;text-align:left!important}
+.brevo-lt .sib-form-block{padding:0!important;margin:0 0 18px!important}
+.brevo-lt .entry__label{font:500 15px/1.4 var(--sans)!important;color:var(--ink)!important;margin-bottom:6px!important;display:block}
+.brevo-lt .entry__label::after{color:var(--grey)!important}
+.brevo-lt .entry__field{border:0!important;box-shadow:none!important;background:transparent!important}
+.brevo-lt .input{width:100%!important;font:400 16px/1.5 var(--sans)!important;color:var(--ink)!important;background:#fff!important;border:1px solid var(--ink)!important;border-radius:2px!important;padding:12px 14px!important;min-height:48px;box-sizing:border-box}
+.brevo-lt textarea.input{min-height:140px;resize:vertical}
+.brevo-lt .input:focus{outline:2px solid var(--green)!important;outline-offset:2px}
+.brevo-lt .entry__error{font:400 14px var(--sans)!important;color:#9B2C2C!important;background:transparent!important;border:0!important;padding:6px 0 0!important}
+.brevo-lt .sib-form-block__button{font:500 16px var(--sans)!important;background:var(--ink)!important;color:#fff!important;border:1px solid var(--ink)!important;border-radius:2px!important;padding:0 24px!important;min-height:52px;display:inline-flex!important;align-items:center;gap:10px}
+.brevo-lt .sib-form-block__button:hover{background:#2A322E!important}
+.brevo-lt .progress-indicator__icon{width:16px;height:16px;fill:currentColor}
+.brevo-lt .sib-form-message-panel{max-width:560px;font:400 16px/1.5 var(--sans)!important;border-radius:2px!important;padding:14px 16px!important;margin-bottom:18px}
+.brevo-lt #success-message{color:var(--ink)!important;background:var(--soft)!important;border:1px solid var(--green)!important}
+.brevo-lt #error-message{color:#661d1d!important;background:#fff1f1!important;border:1px solid #c53030!important}
+.brevo-lt .input--hidden{display:none!important}
+.brevo-lt .sib-form-message-panel{display:none}
+.brevo-lt .sib-form-message-panel--active{display:block}
+.brevo-lt .sib-hide-loader-icon{display:none}
 .note.on{display:block}
 
 /* bottom */
@@ -205,6 +223,7 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 .flogo{display:flex;align-items:center;gap:12px}
 .flogo span{font-size:22px;letter-spacing:-.01em}
 </style>
+<link rel="stylesheet" href="https://sibforms.com/forms/end-form/build/sib-styles.css">
 </head>
 <body>
 
@@ -482,7 +501,7 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <p>This website sets no cookies and uses no analytics or tracking tools. Fonts, images and the video are served from this website's own server; no data is sent to third parties when they load. The only external content is the contact form (see section 4).</p>
 
 <h2>4. Contact form</h2>
-<p>If you use the contact form, the data you enter (name, e-mail address and your message) is processed to answer your request. The form is provided by Tally BV, Ghent, Belgium, which stores the data in the EU on my behalf under a data processing agreement. When you open the contact page, the form is loaded from Tally's servers, which receive your IP address and browser information for that purpose.</p>
+<p>If you use the contact form, the data you enter (name, e-mail address and your message) is processed to answer your request. The form is provided by Brevo (Sendinblue SAS, 17 rue Salneuve, 75017 Paris, France), which processes the data on my behalf under a data processing agreement. When you open the contact page, the form's stylesheet and script are loaded from Brevo's servers, which receive your IP address and browser information for that purpose.</p>
 <p>Legal basis: Art. 6(1)(b) GDPR (steps prior to a contract) and Art. 6(1)(f) GDPR (answering your request). I delete the data once your request has been dealt with, unless statutory retention periods apply.</p>
 
 <h2>5. Contact by e-mail or phone</h2>
@@ -509,7 +528,22 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <div data-page="contact">
 <section class="sec"><div class="wrap two">
 <div class="stack g24"><span class="mono">Contact</span><h1 style="font-size:clamp(36px,4.4vw,60px)">Let's talk.</h1><p class="lead">Tell me how I can help.</p></div>
-<div class="tally-wrap"><iframe data-tally-src="https://tally.so/embed/ladlOV?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="460" frameborder="0" marginheight="0" marginwidth="0" title="Let's talk"></iframe></div>
+<div class="sib-form brevo-lt">
+<div id="sib-form-container" class="sib-form-container">
+<div id="error-message" role="alert" aria-atomic="true" class="sib-form-message-panel"><div class="sib-form-message-panel__text sib-form-message-panel__text--center"><span class="sib-form-message-panel__inner-text">Your message could not be sent. Please try again.</span></div></div>
+<div id="success-message" role="status" aria-atomic="true" class="sib-form-message-panel"><div class="sib-form-message-panel__text sib-form-message-panel__text--center"><span class="sib-form-message-panel__inner-text">Thanks! Your message is on its way. I&#39;ll get back to you soon.</span></div></div>
+<div id="sib-container" class="sib-container--large sib-container--vertical">
+<form id="sib-form" method="POST" action="https://83ba2e58.sibforms.com/serve/MUIFAChOdM6StWHc0SPx8borWNzwh7QQBzhTUylv2SpEl1bIasIJXxgH1009DbUyOfJt3_Adj57tlAaLQuIAPOBdj9FwwKMSodcYZXwhccHdry0RXnL94E-W_MWFmwWwp0QzUt1hDg0Kx4JlYVRgajGJr9iuVnpfEEFvSxs8yiU3-z7XLkTEGxpKEfu82aAoJAwiAg89g75cR9Tl4A==" data-type="subscription">
+<div class="sib-input sib-form-block"><div class="form__entry entry_block"><div class="form__label-row"><label class="entry__label" for="FIRSTNAME" data-required="*">Name</label><div class="entry__field"><input class="input" maxlength="200" type="text" id="FIRSTNAME" name="FIRSTNAME" autocomplete="given-name" data-required="true" required></div></div><div id="sib-field-lt-1-error" class="entry__error entry__error--primary"></div></div></div>
+<div class="sib-input sib-form-block"><div class="form__entry entry_block"><div class="form__label-row"><label class="entry__label" for="EMAIL" data-required="*">Work email</label><div class="entry__field"><input class="input" type="email" id="EMAIL" name="EMAIL" autocomplete="email" value="" data-required="true" required></div></div><div id="sib-field-lt-2-error" class="entry__error entry__error--primary"></div></div></div>
+<div class="sib-input sib-form-block"><div class="form__entry entry_block"><div class="form__label-row"><label class="entry__label" for="MESSAGE" data-required="*">What&#39;s on your mind?</label><div class="entry__field"><textarea rows="5" class="input" maxlength="500" id="MESSAGE" name="MESSAGE" autocomplete="off" data-required="true" required placeholder="A change that won&#39;t stick, an event you&#39;re planning, an idea you&#39;d like to test…"></textarea></div></div><div id="sib-field-lt-3-error" class="entry__error entry__error--primary"></div></div></div>
+<div class="sib-form-block"><button class="sib-form-block__button sib-form-block__button-with-loader btn ink" form="sib-form" type="submit"><svg class="icon clickable__icon progress-indicator__icon sib-hide-loader-icon" viewBox="0 0 512 512" aria-hidden="true"><path d="M460.116 373.846l-20.823-12.022c-5.541-3.199-7.54-10.159-4.663-15.874 30.137-59.886 28.343-131.652-5.386-189.946-33.641-58.394-94.896-95.833-161.827-99.676C261.028 55.961 256 50.751 256 44.352V20.309c0-6.904 5.808-12.337 12.703-11.982 83.556 4.306 160.163 50.864 202.11 123.677 42.063 72.696 44.079 162.316 6.031 236.832-3.14 6.148-10.75 8.461-16.728 5.01z"/></svg>Send</button></div>
+<input type="text" name="email_address_check" value="" class="input--hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="locale" value="en">
+</form>
+</div>
+</div>
+</div>
 </div></section>
 </div>
 
@@ -585,9 +619,21 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
     dots.forEach(function(d,i){bind(d,i,d);});
     paint();
   }
-  (function(){var d=document,w="https://tally.so/widgets/embed.js",v=function(){if(typeof Tally!=="undefined"){Tally.loadEmbeds();}else{d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function(e){e.src=e.dataset.tallySrc;});}};if(typeof Tally!=="undefined"){v();}else if(!d.querySelector('script[src="'+w+'"]')){var sc=d.createElement("script");sc.src=w;sc.onload=v;sc.onerror=v;d.body.appendChild(sc);}})();
   [].forEach.call(document.querySelectorAll('form[data-mock]'),function(f){f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.note').classList.add('on');});});
 })();
 </script>
+<script>
+  window.REQUIRED_CODE_ERROR_MESSAGE = 'Please choose a country code';
+  window.LOCALE = 'en';
+  window.EMAIL_INVALID_MESSAGE = window.SMS_INVALID_MESSAGE = "Please check this entry and try again.";
+  window.REQUIRED_ERROR_MESSAGE = "This field cannot be left blank.";
+  window.GENERIC_INVALID_MESSAGE = "Please check this entry and try again.";
+  window.INVALID_NUMBER = "Please check this entry and try again.";
+  window.INVALID_DATE = "Please enter a valid date";
+  window.REQUIRED_MULTISELECT_MESSAGE = 'Please select at least 1 option';
+  window.translation = { common: { selectedList: '{quantity} list selected', selectedLists: '{quantity} lists selected', selectedOption: '{quantity} selected', selectedOptions: '{quantity} selected' } };
+  var AUTOHIDE = Boolean(0);
+</script>
+<script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
 </body>
 </html>
