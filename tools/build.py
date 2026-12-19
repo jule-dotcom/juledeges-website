@@ -35,7 +35,7 @@ DE = [
  ('<li>Start with the business</li><li>Design for how people really learn and change</li><li>Measure what shifts</li>',
   '<li>Beim Geschäft starten</li><li>So gestalten, wie Menschen wirklich lernen und sich verändern</li><li>Messen, was sich bewegt</li>'),
  ('And with AI, the same pattern is repeating.', 'Und mit KI wiederholt sich gerade dasselbe Muster.'),
- ('See how I help', 'So helfe ich'),
+ ('See coaching, keynotes and AI consulting', 'Coaching, Keynotes und KI-Beratung ansehen'),
  ('alt="Portrait of Jule Deges"', 'alt="Porträt von Jule Deges"'),
  # offers
  ('>How I help<', '>So arbeite ich<'),
