@@ -31,7 +31,7 @@ DE = [
  ('<span class="dim">Insight is easy.</span><br>Behavior change<br>is hard.',
   '<span class="dim">Einsicht ist leicht.</span><br>Verhaltensänderung<br>ist schwer.'),
  ("And it's my favorite problem. I'm an organizational psychologist, and I help companies make change stick: start with what the business needs, design for how people really learn, and measure what actually shifts.",
-  'Und genau das ist mein Lieblingsproblem. Ich bin Organisationspsychologin und sorge dafür, dass Veränderung im Alltag ankommt. Ich starte bei dem, was dein Unternehmen wirklich braucht. Ich gestalte so, wie Menschen tatsächlich lernen. Und ich messe, was sich am Ende verändert.'),
+  'Und genau das ist mein Lieblingsproblem. Als Organisationspsychologin sorge ich dafür, dass Veränderung im Alltag ankommt. So startet Entwicklung bei dem, was dein Unternehmen wirklich braucht. Sie passt dazu, wie deine Leute tatsächlich lernen. Und du siehst, was sich am Ende verändert.'),
  ('See how I help', 'So helfe ich'),
  ('alt="Portrait of Jule Deges"', 'alt="Porträt von Jule Deges"'),
  # offers
