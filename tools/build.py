@@ -18,7 +18,7 @@ DE = [
  ('Jule Deges · Organizational psychologist &amp; coach', 'Jule Deges · Organisationspsychologin &amp; Coach'),
  # header + nav
  ('aria-label="Jule Deges, home"', 'aria-label="Jule Deges, Startseite"'),
- ('Book a 30 min intro call', '30 Min. Kennenlernen buchen'),
+ ('Book a 30 min intro call', '30 Min. Kennenlernen'),
  ('aria-label="Main"', 'aria-label="Hauptmenü"'),
  ('Individual &amp; Team Coaching', 'Einzel- &amp; Teamcoaching'),
  ('Moderation &amp; Speaking', 'Moderation &amp; Keynotes'),
@@ -235,7 +235,7 @@ PRIV_DE = '''<div class="legal">
 <p>Wenn du mich direkt kontaktierst, verarbeite ich deine Angaben, um deine Anfrage zu bearbeiten. Rechtsgrundlage: Art. 6 Abs. 1 lit. b und f DSGVO.</p>
 
 <h2>6. Buchung eines Kennenlerngesprächs</h2>
-<p>Der Button „30 Min. Kennenlernen buchen“ führt zu einer Buchungsseite von Google Kalender. Erst wenn du ihn anklickst, verlässt du diese Website, und Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, verarbeitet die Daten, die du dort eingibst (etwa Name, E-Mail-Adresse und den gewählten Termin). Dabei können Daten an Google LLC in den USA übermittelt werden, die unter dem EU-U.S. Data Privacy Framework zertifiziert ist. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO. Details: Datenschutzerklärung von Google unter policies.google.com/privacy.</p>
+<p>Der Button „30 Min. Kennenlernen“ führt zu einer Buchungsseite von Google Kalender. Erst wenn du ihn anklickst, verlässt du diese Website, und Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, verarbeitet die Daten, die du dort eingibst (etwa Name, E-Mail-Adresse und den gewählten Termin). Dabei können Daten an Google LLC in den USA übermittelt werden, die unter dem EU-U.S. Data Privacy Framework zertifiziert ist. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO. Details: Datenschutzerklärung von Google unter policies.google.com/privacy.</p>
 
 <h2>7. Links zu LinkedIn und zur Academy-Seite</h2>
 <p>Diese Website verlinkt mit einfachen Links auf mein LinkedIn-Profil und auf die separate Academy-Landingpage (whats-next-canvas.vercel.app). An diese Seiten werden erst Daten übermittelt, wenn du einen Link anklickst; was dort geschieht, beschreiben deren eigene Datenschutzerklärungen.</p>
