@@ -151,7 +151,7 @@ DE = [
  ('<span class="mono">Certificate</span>', '<span class="mono">Zertifikat</span>'),
  ('Register your interest', 'Interesse vormerken'),
  ('>My position<', '>Meine Haltung<'),
- ('Launches are easy. Adoption is hard. Design for the second.', 'Launchen ist leicht. Nutzung ist schwer. Ich gestalte für das Zweite.'),
+ ('Launches are easy. Adoption is hard. Design for the second.', 'Launchen ist leicht. Nutzung braucht Design.'),
  # about
  ("Hi, I'm Jule.", 'Hallo, ich bin Jule.'),
  ("I'm an organizational psychologist, and I'm a little obsessed with one question: why do people know what to do differently, and then don't?",
