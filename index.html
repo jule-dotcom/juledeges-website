@@ -1,10 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Jule Deges, organizational psychologist. Coaching, moderation and speaking, and AI in HR, learning and coaching, grounded in behavioral science.">
-<title>Jule Deges · Organizational psychologist &amp; coach</title>
+<meta name="description" content="Jule Deges, Organisationspsychologin. Coaching, Moderation und Keynotes sowie KI in HR, Lernen und Coaching, fundiert in Verhaltenswissenschaft.">
+<link rel="alternate" hreflang="de" href="https://juledeges.com/">
+<link rel="alternate" hreflang="en" href="https://juledeges.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://juledeges.com/">
+<title>Jule Deges · Organisationspsychologin &amp; Coach</title>
 <style>
 @font-face{font-family:'Instrument Sans';font-weight:400;font-display:swap;src:url('fonts/instrument-sans-latin-400-normal.woff2') format('woff2')}
 @font-face{font-family:'Instrument Sans';font-weight:500;font-display:swap;src:url('fonts/instrument-sans-latin-500-normal.woff2') format('woff2')}
@@ -60,6 +63,12 @@ h3{font-size:24px;line-height:1.2;letter-spacing:-.01em}
 header{position:sticky;top:0;z-index:10;background:var(--white);border-bottom:1px solid var(--line)}
 .head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 28px;padding-top:10px}
 .logo img{height:34px;width:auto}
+.hr{display:flex;align-items:center;gap:20px}
+.lang{display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:13px;letter-spacing:.06em}
+.lang a{text-decoration:none;color:var(--grey);padding:10px 2px}
+.lang a[aria-current]{color:var(--ink);font-weight:500}
+.lang a:hover{color:var(--green)}
+.lang span{color:var(--line)}
 nav.main{flex:1 1 100%;display:flex;align-items:center;gap:0 28px;flex-wrap:wrap}
 nav.main a{position:relative;font-size:15px;text-decoration:none;padding:9px 0 13px}
 nav.main a::after{content:"";position:absolute;left:50%;bottom:-4px;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:var(--ink);opacity:0;transform:scale(.4);transition:transform .3s cubic-bezier(.2,.7,.2,1),opacity .2s,background-color .2s}
@@ -73,7 +82,8 @@ nav.main a[aria-current="page"]::after{opacity:1;background:var(--dot);transform
 
 /* hero */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:48px 72px;align-items:center;padding:56px 0 72px}
-.hi{font-size:22px;line-height:1.3;font-weight:500;letter-spacing:-.01em}
+.hi{font-size:20px;line-height:1.4;font-weight:500}
+.hero h1{font-size:clamp(38px,4.6vw,64px);line-height:1.05}
 .me{position:relative;width:clamp(210px,25vw,310px);aspect-ratio:1/1}
 .me svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .me-ring{fill:none;stroke:var(--ink);stroke-width:1.2px;vector-effect:non-scaling-stroke}
@@ -105,7 +115,7 @@ nav.main a[aria-current="page"]::after{opacity:1;background:var(--dot);transform
 .ways{border-bottom:1px solid var(--line)}
 .way{border-top:1px solid var(--line)}
 .way:first-child{border-top-color:var(--ink)}
-.way-h{display:grid;grid-template-columns:28px minmax(0,1fr) 20px;align-items:center;gap:12px;width:100%;padding:20px 0;border:0;background:none;color:var(--ink);font:500 24px/1.2 var(--sans);letter-spacing:-.01em;text-align:left;cursor:pointer}
+.way-h{display:grid;grid-template-columns:minmax(0,1fr) 20px;align-items:center;gap:12px;width:100%;padding:20px 0;border:0;background:none;color:var(--ink);font:500 24px/1.2 var(--sans);letter-spacing:-.01em;text-align:left;cursor:pointer}
 .way-h:hover .t{color:var(--green)}
 .way-h .pm{position:relative;width:16px;height:16px;justify-self:end}
 .way-h .pm::before,.way-h .pm::after{content:"";position:absolute;left:0;top:7.25px;width:16px;height:1.5px;background:var(--ink);transition:transform .3s}
@@ -113,7 +123,7 @@ nav.main a[aria-current="page"]::after{opacity:1;background:var(--dot);transform
 .way.on .way-h .pm::after{transform:rotate(0deg)}
 .way-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s cubic-bezier(.2,.7,.2,1)}
 .way.on .way-b{grid-template-rows:1fr}
-.way-b > div{min-height:0;overflow:hidden;padding-left:40px}
+.way-b > div{min-height:0;overflow:hidden}
 .way-b p{font-size:16px;color:var(--grey);max-width:520px}
 .way-b ul{list-style:none;padding:0;margin:14px 0 6px;border-bottom:1px solid var(--line)}
 .way-b li{border-top:1px solid var(--line);padding:11px 0;font-size:16px;font-weight:500}
@@ -134,6 +144,7 @@ nav.main a[aria-current="page"]::after{opacity:1;background:var(--dot);transform
 .rows > *{border-top:1px solid var(--line);padding:22px 0}
 .rows > *:first-child{border-top-color:var(--ink)}
 .item{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 24px}
+.item.solo{grid-template-columns:minmax(0,1fr)}
 .item h3{font-size:20px;line-height:1.3}
 .item p{font-size:16px;color:var(--grey);margin-top:6px}
 .legal{max-width:760px}
@@ -231,14 +242,14 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 
 <header>
 <div class="wrap head">
-<a class="logo" href="#home" aria-label="Jule Deges, home"><img src="img/logo.png" alt="Jule Deges. Designing better work."></a>
-<a class="btn primary small" href="https://calendar.app.google/npxuVYgnTDMP3irp7">Book a 30 min intro call</a>
-<nav class="main" id="nav" aria-label="Main">
-<a href="#coaching">Individual &amp; Team Coaching</a>
-<a href="#speaking">Moderation &amp; Speaking</a>
-<a href="#ai-learning-design">AI in HR, Learning &amp; Coaching</a>
-<a href="#about">About me</a>
-<a href="#contact">Let's talk</a>
+<a class="logo" href="#home" aria-label="Jule Deges, Startseite"><img src="img/logo.png" alt="Jule Deges. Designing better work."></a>
+<div class="hr"><div class="lang" aria-label="Sprache"><a aria-current="true" lang="de">DE</a><span aria-hidden="true">/</span><a href="en/" data-base="en/" lang="en" hreflang="en">EN</a></div><a class="btn primary small" href="https://calendar.app.google/npxuVYgnTDMP3irp7">30 Min. Kennenlernen buchen</a></div>
+<nav class="main" id="nav" aria-label="Hauptmenü">
+<a href="#coaching">Einzel- &amp; Teamcoaching</a>
+<a href="#speaking">Moderation &amp; Keynotes</a>
+<a href="#ai-learning-design">KI in HR, Lernen &amp; Coaching</a>
+<a href="#about">Über mich</a>
+<a href="#contact">Lass uns sprechen</a>
 </nav>
 </div>
 </header>
@@ -250,54 +261,54 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <div class="wrap">
 <section class="hero">
 <div class="stack g24" style="align-items:flex-start">
-<p class="hi">Hi there, I'm Jule.</p>
-<h1><span class="dim">Insight is easy.</span><br>Behavior change<br>is hard.</h1>
-<p class="lead">And it's my favorite problem. I'm an organizational psychologist, and I help companies make change stick: start with what the business needs, design for how people really learn, and measure what actually shifts.</p>
-<div class="row"><a class="more down" href="#offers">See how I help<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"></path></svg></a></div>
+<p class="hi">Hallo, ich bin Jule.</p>
+<h1><span class="dim">Verstehen ist leicht.</span><br>Verändern ist schwer.</h1>
+<p class="lead">Und genau das ist mein Lieblingsproblem. Als Organisationspsychologin helfe ich Unternehmen, dass Veränderung bleibt: Ich setze bei dem an, was das Geschäft braucht, gestalte so, wie Menschen wirklich lernen, und messe, was sich tatsächlich verändert.</p>
+<div class="row"><a class="more down" href="#offers">So helfe ich<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"></path></svg></a></div>
 </div>
-<figure class="me"><svg viewBox="0 0 400 400" aria-hidden="true"><circle class="me-ring" cx="200" cy="200" r="188"></circle><circle class="me-dot" cx="343" cy="57" r="11"></circle></svg><img src="img/portrait.jpg" alt="Portrait of Jule Deges"></figure>
+<figure class="me"><svg viewBox="0 0 400 400" aria-hidden="true"><circle class="me-ring" cx="200" cy="200" r="188"></circle><circle class="me-dot" cx="343" cy="57" r="11"></circle></svg><img src="img/portrait.jpg" alt="Porträt von Jule Deges"></figure>
 </section>
 </div>
 
 <section class="sec line" id="offers">
 <div class="wrap stack g32">
 <div class="stack g16">
-<span class="mono">How I help</span>
-<h2>One foundation. Three ways to work together.</h2>
+<span class="mono">So arbeite ich</span>
+<h2>Eine Grundlage. Drei Wege der Zusammenarbeit.</h2>
 </div>
 <div class="model" id="model">
 <div class="orbit">
 <svg viewBox="0 0 400 400" aria-hidden="true">
 <circle class="ring" cx="200" cy="200" r="168"></circle>
-<g class="dot" style="--dx:10.4px;--dy:-6px"><circle class="hit" cx="345.5" cy="116" r="26"></circle><circle class="pt" cx="345.5" cy="116" r="7"></circle><text x="320" y="131">A</text></g>
-<g class="dot" style="--dx:0px;--dy:12px"><circle class="hit" cx="200" cy="368" r="26"></circle><circle class="pt" cx="200" cy="368" r="7"></circle><text x="200" y="340">B</text></g>
-<g class="dot" style="--dx:-10.4px;--dy:-6px"><circle class="hit" cx="54.5" cy="116" r="26"></circle><circle class="pt" cx="54.5" cy="116" r="7"></circle><text x="80" y="131">C</text></g>
+<g class="dot" style="--dx:10.4px;--dy:-6px" role="button" aria-label="Einzel- und Teamcoaching anzeigen"><circle class="hit" cx="345.5" cy="116" r="26"></circle><circle class="pt" cx="345.5" cy="116" r="7"></circle></g>
+<g class="dot" style="--dx:0px;--dy:12px" role="button" aria-label="Moderation und Keynotes anzeigen"><circle class="hit" cx="200" cy="368" r="26"></circle><circle class="pt" cx="200" cy="368" r="7"></circle></g>
+<g class="dot" style="--dx:-10.4px;--dy:-6px" role="button" aria-label="KI in HR, Lernen und Coaching anzeigen"><circle class="hit" cx="54.5" cy="116" r="26"></circle><circle class="pt" cx="54.5" cy="116" r="7"></circle></g>
 </svg>
-<div class="core"><span class="mono">The foundation</span><h3>Behavioral science</h3><p>How people really learn and change, grounded in research and tested in practice.</p></div>
+<div class="core"><span class="mono">Die Grundlage</span><h3>Verhaltenswissenschaft</h3><p>Wie Menschen wirklich lernen und sich verändern. Fundiert in der Forschung, erprobt in der Praxis.</p></div>
 </div>
 <div class="ways">
 <div class="way on">
-<button class="way-h" type="button" id="way-h-0" aria-expanded="true" aria-controls="way-b-0"><span class="mono">A</span><span class="t">Individual &amp; Team Coaching</span><span class="pm" aria-hidden="true"></span></button>
+<button class="way-h" type="button" id="way-h-0" aria-expanded="true" aria-controls="way-b-0"><span class="t">Einzel- &amp; Teamcoaching</span><span class="pm" aria-hidden="true"></span></button>
 <div class="way-b" id="way-b-0" role="region" aria-labelledby="way-h-0"><div>
-<p>For executives, leadership teams and the leaders HR develops. Coaching that turns intent into behavior.</p>
-<ul><li>Individual coaching</li><li>Team coaching</li><li>Leadership development</li></ul>
-<a class="more" href="#coaching">Learn more<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+<p>Für Führungskräfte, Führungsteams und Programme der Führungskräfteentwicklung. Coaching, das aus Vorsätzen Verhalten macht.</p>
+<ul><li>Einzelcoaching</li><li>Teamcoaching</li><li>Führungskräfteentwicklung</li></ul>
+<a class="more" href="#coaching">Mehr erfahren<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
 </div></div>
 </div>
 <div class="way">
-<button class="way-h" type="button" id="way-h-1" aria-expanded="false" aria-controls="way-b-1"><span class="mono">B</span><span class="t">Moderation &amp; Speaking</span><span class="pm" aria-hidden="true"></span></button>
+<button class="way-h" type="button" id="way-h-1" aria-expanded="false" aria-controls="way-b-1"><span class="t">Moderation &amp; Keynotes</span><span class="pm" aria-hidden="true"></span></button>
 <div class="way-b" id="way-b-1" role="region" aria-labelledby="way-h-1"><div>
-<p>Keynotes and moderation for leadership conferences, large-group formats and company events.</p>
+<p>Keynotes und Moderation für Führungskonferenzen, Großgruppenformate und Unternehmensevents.</p>
 <ul><li>Keynotes</li><li>Moderation</li></ul>
-<a class="more" href="#speaking">Learn more<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+<a class="more" href="#speaking">Mehr erfahren<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
 </div></div>
 </div>
 <div class="way">
-<button class="way-h" type="button" id="way-h-2" aria-expanded="false" aria-controls="way-b-2"><span class="mono">C</span><span class="t">AI in HR, Learning &amp; Coaching</span><span class="pm" aria-hidden="true"></span></button>
+<button class="way-h" type="button" id="way-h-2" aria-expanded="false" aria-controls="way-b-2"><span class="t">KI in HR, Lernen &amp; Coaching</span><span class="pm" aria-hidden="true"></span></button>
 <div class="way-b" id="way-b-2" role="region" aria-labelledby="way-h-2"><div>
-<p>AI coaches and learning agents that help people learn, lead and work differently.</p>
-<ul><li>Building AI agents for HR, learning &amp; coaching</li><li>AI operating model</li><li>AI Academy for HR and L&amp;D</li></ul>
-<a class="more" href="#ai-learning-design">Learn more<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+<p>KI-Coaches und Lernagenten, die Menschen helfen, anders zu lernen, zu führen und zu arbeiten.</p>
+<ul><li>KI-Agenten für HR, Lernen &amp; Coaching bauen</li><li>KI-Operating-Model</li><li>KI-Academy für HR und L&amp;D</li></ul>
+<a class="more" href="#ai-learning-design">Mehr erfahren<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
 </div></div>
 </div>
 </div>
@@ -305,22 +316,22 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 </div>
 </section>
 
-<section aria-label="Jule on stage at TEDxNuremberg"><div class="film">
+<section aria-label="Jule auf der Bühne bei TEDxNuremberg"><div class="film">
 <video id="film" muted loop playsinline autoplay preload="metadata" poster="media/tedx-poster.jpg"><source src="media/tedx-loop.mp4" type="video/mp4"></video>
-<button class="film-btn" id="film-btn" type="button" aria-label="Pause video"><svg class="i-pause" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"></path></svg><svg class="i-play" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 3l8 5-8 5z"></path></svg></button>
+<button class="film-btn" id="film-btn" type="button" aria-label="Video pausieren"><svg class="i-pause" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"></path></svg><svg class="i-play" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 3l8 5-8 5z"></path></svg></button>
 </div></section>
 
 <section class="sec">
 <div class="wrap two">
 <div class="stack g24">
-<span class="mono">The challenge</span>
-<h2>Companies invest in their people. Little of it changes how work gets done.</h2>
-<p class="lead">What it takes: start with the business, design for how people really learn and change, and measure what shifts.</p>
+<span class="mono">Die Herausforderung</span>
+<h2>Unternehmen investieren in ihre Leute. Am Arbeitsalltag ändert das oft wenig.</h2>
+<p class="lead">Was es braucht: beim Geschäft ansetzen, so gestalten, wie Menschen wirklich lernen und sich verändern, und messen, was sich bewegt.</p>
 </div>
 <div class="rows">
-<div class="item"><span class="mono">01</span><div><h3>Built far from the business</h3><p>Programs start from trends, catalogs or new tools, not from the outcome the business needs.</p></div></div>
-<div class="item"><span class="mono">02</span><div><h3>Training rarely becomes behavior</h3><p>The most common training methods show minimal effects on measurable behavior (Albarracín et al., 2024).</p></div></div>
-<div class="item"><span class="mono">03</span><div><h3>Measured by activity, not impact</h3><p>We count participants, completions and launches. Rarely what people do differently.</p></div></div>
+<div class="item solo"><div><h3>Am Geschäft vorbei geplant</h3><p>Programme entstehen aus Trends, Katalogen oder neuen Tools, nicht aus dem Ergebnis, das das Unternehmen braucht.</p></div></div>
+<div class="item solo"><div><h3>Training wird selten zu Verhalten</h3><p>Die gängigsten Trainingsmethoden zeigen kaum Wirkung auf messbares Verhalten (Albarracín et al., 2024).</p></div></div>
+<div class="item solo"><div><h3>Gemessen an Aktivität, nicht an Wirkung</h3><p>Gezählt werden Teilnehmende, Abschlüsse und Launches. Selten, was Menschen anders machen.</p></div></div>
 </div>
 </div>
 </section>
@@ -328,15 +339,15 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <section class="sec line">
 <div class="wrap two">
 <div class="stack g24">
-<span class="mono">AI Academy for HR and L&amp;D</span>
-<h2>Build your own AI coaches and learning agents.</h2>
-<p class="lead">Download the free canvas to plan your first one, or register your interest in the first cohort, starting March 2027.</p>
-<a class="more" href="https://whats-next-canvas.vercel.app/">Go to the Academy<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+<span class="mono">KI-Academy für HR und L&amp;D</span>
+<h2>Bau deine eigenen KI-Coaches und Lernagenten.</h2>
+<p class="lead">Plane deinen ersten mit dem kostenlosen Canvas oder merk dich für die erste Kohorte ab März 2027 vor.</p>
+<a class="more" href="https://whats-next-canvas.vercel.app/">Zur Academy<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
 </div>
 <div class="stack g24">
-<span class="mono">Rooted in science</span>
-<p class="lead">My practice rests on research, including my own peer-reviewed work on nudging.</p>
-<a class="more" href="#about">Research and publications<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+<span class="mono">Wissenschaftlich fundiert</span>
+<p class="lead">Meine Arbeit baut auf Forschung auf, auch auf meiner eigenen, peer-reviewten Arbeit zu Nudging.</p>
+<a class="more" href="#about">Forschung und Publikationen<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
 </div>
 </div>
 </section>
@@ -345,42 +356,42 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <!-- COACHING -->
 <div data-page="coaching">
 <section class="sec"><div class="wrap">
-<div class="stack g24" style="max-width:860px;align-items:flex-start"><span class="mono">Individual &amp; Team Coaching</span><h1 style="font-size:clamp(36px,4.4vw,60px)">Coaching that turns intent into behavior</h1><p class="lead">For leaders and leadership teams in change, and for the HR and L&amp;D teams who develop them.</p></div>
+<div class="stack g24" style="max-width:860px;align-items:flex-start"><span class="mono">Einzel- &amp; Teamcoaching</span><h1 style="font-size:clamp(36px,4.4vw,60px)">Coaching, das aus Vorsätzen Verhalten macht</h1><p class="lead">Für Führungskräfte und Führungsteams in Veränderung und für die HR- und L&amp;D-Teams, die sie entwickeln.</p></div>
 </div></section>
 <section class="sec line"><div class="wrap three">
-<div class="card"><h3>Individual coaching</h3><p>For executives and senior leaders facing a new role, a transformation or a tough leadership call. Solution-focused, transfer-built, and grounded in coaching science.</p><span class="mono for">For leaders, division heads and executives</span></div>
-<div class="card"><h3>Team coaching</h3><p>For executive and leadership teams that need to align in change: clarify roles, decide together and lead the organization through transformation.</p><span class="mono for">For leadership teams and teams in change</span></div>
-<div class="card"><h3>Leadership development</h3><p>Multi-method programs that combine coaching, training, peer learning and AI coaching and learning technology, with transfer designed in from day one. Success is measured by what leaders do differently.</p><span class="mono for">For HR and L&amp;D teams</span></div>
+<div class="card"><h3>Einzelcoaching</h3><p>Für Executives und Führungskräfte vor einer neuen Rolle, einer Transformation oder einer schwierigen Führungsentscheidung. Lösungsorientiert, auf Transfer ausgelegt und fundiert in der Coaching-Wissenschaft.</p><span class="mono for">Für Führungskräfte, Bereichsleitungen und Executives</span></div>
+<div class="card"><h3>Teamcoaching</h3><p>Für Geschäftsführungs- und Führungsteams, die sich in Veränderung neu ausrichten: Rollen klären, gemeinsam entscheiden und die Organisation durch die Transformation führen.</p><span class="mono for">Für Führungsteams und Teams in Veränderung</span></div>
+<div class="card"><h3>Führungskräfteentwicklung</h3><p>Programme, die Coaching, Training, Peer Learning sowie KI-Coaching- und Lerntechnologie verbinden, mit Transfer von Anfang an mitgedacht. Erfolg misst sich daran, was Führungskräfte anders machen.</p><span class="mono for">Für HR- und L&amp;D-Teams</span></div>
 </div></section>
 <section class="sec soft"><div class="wrap stack g32">
-<div class="stack g16"><span class="mono">What makes it different</span><h2>Behavior change, made simple.</h2><p class="lead">Insight in a session is only the start. I design the environment, the content and the methods around it, so the new behavior becomes the easy one.</p></div>
+<div class="stack g16"><span class="mono">Was es anders macht</span><h2>Verhaltensänderung, einfach gemacht.</h2><p class="lead">Die Erkenntnis in der Session ist nur der Anfang. Ich gestalte das Umfeld, die Inhalte und die Methoden drumherum, damit das neue Verhalten das leichte wird.</p></div>
 <div class="chain">
-<div class="step"><div class="mark" aria-hidden="true"><i></i><b></b></div><strong>Insight</strong><span class="muted">in the session</span></div>
-<div class="step nudge"><div class="mark" aria-hidden="true"><i></i><b></b></div><strong>Design</strong><span class="muted">environment, content, methods</span></div>
-<div class="step"><div class="mark" aria-hidden="true"><i></i><b></b></div><strong>Behavior</strong><span class="muted">that lasts</span></div>
+<div class="step"><div class="mark" aria-hidden="true"><i></i><b></b></div><strong>Erkenntnis</strong><span class="muted">in der Session</span></div>
+<div class="step nudge"><div class="mark" aria-hidden="true"><i></i><b></b></div><strong>Design</strong><span class="muted">Umfeld, Inhalte, Methoden</span></div>
+<div class="step"><div class="mark" aria-hidden="true"><i></i><b></b></div><strong>Verhalten</strong><span class="muted">das bleibt</span></div>
 </div>
-<span class="mono">Rooted in behavioral science and my own research</span>
+<span class="mono">Fundiert in Verhaltenswissenschaft und eigener Forschung</span>
 </div></section>
 </div>
 
 <!-- SPEAKING -->
 <div data-page="speaking">
 <section class="sec"><div class="wrap stack g32">
-<div class="stack g24"><span class="mono">Moderation &amp; Speaking</span><h1 style="font-size:clamp(36px,4.4vw,60px)">On stage at leadership and company events</h1></div>
+<div class="stack g24"><span class="mono">Moderation &amp; Keynotes</span><h1 style="font-size:clamp(36px,4.4vw,60px)">Auf der Bühne bei Führungs- und Unternehmensevents</h1></div>
 <div class="banner">
-<img src="img/stage.jpg" alt="Jule Deges moderating a summit" style="object-position:50% 15%">
-<img src="img/audience.jpg" alt="Jule Deges speaking to a large audience" style="object-position:78% 50%">
-<img src="img/panel.jpg" alt="Jule Deges on a panel" style="object-position:55% 50%">
-<img src="img/session.jpg" alt="Jule Deges facilitating a leadership session" style="object-position:72% 60%">
+<img src="img/stage.jpg" alt="Jule Deges moderiert einen Summit" style="object-position:50% 15%">
+<img src="img/audience.jpg" alt="Jule Deges spricht vor großem Publikum" style="object-position:78% 50%">
+<img src="img/panel.jpg" alt="Jule Deges auf einem Panel" style="object-position:55% 50%">
+<img src="img/session.jpg" alt="Jule Deges leitet eine Führungssession" style="object-position:72% 60%">
 </div>
 </div></section>
 <section class="sec line"><div class="wrap two">
-<div class="stack g16"><span class="mono">Moderation</span><h2>A psychologist's eye for the room.</h2><p class="lead">Large-group formats, leadership conferences and company offsites, moderated with a psychologist's eye for what makes the difference in in-person events.</p></div>
+<div class="stack g16"><span class="mono">Moderation</span><h2>Mit dem Blick einer Psychologin für den Raum.</h2><p class="lead">Großgruppenformate, Führungskonferenzen und Offsites, moderiert mit dem Blick einer Psychologin dafür, was bei Präsenzformaten den Unterschied macht.</p></div>
 <div class="stack g16"><span class="mono">Keynotes</span>
 <div class="rows">
-<div class="item" style="grid-template-columns:48px minmax(0,1fr)"><span class="mono">01</span><h3>Behavioral science at work: why insight rarely changes behavior, and what does</h3></div>
-<div class="item" style="grid-template-columns:48px minmax(0,1fr)"><span class="mono">02</span><h3>AI coaching: where AI amplifies human coaching and where it can't replace it</h3></div>
-<div class="item" style="grid-template-columns:48px minmax(0,1fr)"><span class="mono">03</span><h3>The future of learning at work</h3></div>
+<div class="item solo"><h3>Verhaltenswissenschaft im Job: Warum Erkenntnis selten Verhalten ändert und was stattdessen wirkt</h3></div>
+<div class="item solo"><h3>KI-Coaching: Wo KI menschliches Coaching verstärkt und wo sie es nicht ersetzen kann</h3></div>
+<div class="item solo"><h3>Die Zukunft des Lernens im Job</h3></div>
 </div></div>
 </div></section>
 </div>
@@ -388,71 +399,71 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <!-- AI -->
 <div data-page="ai-learning-design">
 <section class="sec"><div class="wrap">
-<div class="stack g24" style="max-width:860px;align-items:flex-start"><span class="mono">AI in HR, Learning &amp; Coaching</span><h1 style="font-size:clamp(36px,4.4vw,60px)">AI your people actually use.</h1><p class="lead">Most AI in HR and learning gets launched, then quietly ignored. I help you pick the use cases that matter, design for how people really learn and work, and build adoption in from day one.</p></div>
+<div class="stack g24" style="max-width:860px;align-items:flex-start"><span class="mono">KI in HR, Lernen &amp; Coaching</span><h1 style="font-size:clamp(36px,4.4vw,60px)">KI, die deine Leute wirklich nutzen.</h1><p class="lead">Die meisten KI-Lösungen in HR und Lernen werden gelauncht und dann still ignoriert. Ich helfe dir, die Use Cases zu wählen, die zählen, so zu gestalten, wie Menschen wirklich lernen und arbeiten, und die Nutzung von Anfang an mitzudenken.</p></div>
 </div></section>
 <section class="sec line"><div class="wrap three">
-<div class="card"><span class="mono">Consulting</span><h3>Building AI agents for HR, learning &amp; coaching</h3><p>Hands-on support to design AI agents and coaches for HR, P&amp;C and L&amp;D: from purpose and conversation design to testing and rollout.</p><span class="mono for">For HR, People &amp; Culture and L&amp;D</span></div>
-<div class="card"><span class="mono">Sparring</span><h3>AI operating model</h3><p>Modular sparring for leadership teams on redesigning work, roles, processes and skills for AI.</p><span class="mono for">For senior executives and division heads</span></div>
-<div class="card"><span class="mono">Academy</span><h3>AI Academy for HR and L&amp;D</h3><p>Start with the free AI Coaching &amp; Learning Canvas, or join the first 8-week cohort in March 2027 and build your own AI coach or learning agent.</p><a class="more for" href="https://whats-next-canvas.vercel.app/">Go to the Academy<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a></div>
+<div class="card"><span class="mono">Beratung</span><h3>KI-Agenten für HR, Lernen &amp; Coaching bauen</h3><p>Praktische Begleitung beim Gestalten von KI-Agenten und -Coaches für HR, P&amp;C und L&amp;D: vom Zweck über das Gesprächsdesign bis zu Test und Rollout.</p><span class="mono for">Für HR, People &amp; Culture und L&amp;D</span></div>
+<div class="card"><span class="mono">Sparring</span><h3>KI-Operating-Model</h3><p>Modulares Sparring für Führungsteams: Arbeit, Rollen, Prozesse und Skills für KI neu gestalten.</p><span class="mono for">Für Geschäftsführung und Bereichsleitungen</span></div>
+<div class="card"><span class="mono">Academy</span><h3>KI-Academy für HR und L&amp;D</h3><p>Starte mit dem kostenlosen AI Coaching &amp; Learning Canvas oder bau in der ersten 8-wöchigen Kohorte ab März 2027 deinen eigenen KI-Coach oder Lernagenten.</p><a class="more for" href="https://whats-next-canvas.vercel.app/">Zur Academy<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a></div>
 </div></section>
 <section class="sec line" id="academy"><div class="wrap stack g32">
-<div class="stack g16" style="max-width:860px"><span class="mono">AI Academy for HR and L&amp;D</span><h2>Design AI yourself, not just buy it.</h2><p class="lead">For HR, L&amp;D and People &amp; Culture teams. Whether you are looking for the right first use case or have built agents that people don't use yet.</p></div>
+<div class="stack g16" style="max-width:860px"><span class="mono">KI-Academy für HR und L&amp;D</span><h2>KI selbst gestalten, nicht nur einkaufen.</h2><p class="lead">Für HR-, L&amp;D- und People-&amp;-Culture-Teams. Egal, ob du den richtigen ersten Use Case suchst oder schon Agenten gebaut hast, die noch kaum jemand nutzt.</p></div>
 <div class="two">
-<div class="card"><span class="mono">01 · Free download</span><h3>The AI Coaching &amp; Learning Canvas</h3>
-<p>Go from a first idea to a clear use case for an AI coach or learning companion in 60 to 90 minutes. With a guide, sent to you by e-mail.</p>
+<div class="card"><span class="mono">01 · Kostenloser Download</span><h3>Der AI Coaching &amp; Learning Canvas</h3>
+<p>In 60 bis 90 Minuten von der ersten Idee zum klaren Use Case für einen KI-Coach oder Lernbegleiter. Mit Anleitung, per E-Mail.</p>
 <ul style="list-style:none;padding:0;margin:6px 0 0;border-bottom:1px solid var(--line)">
-<li style="border-top:1px solid var(--line);padding:11px 0;font-size:16px">Five phases, from purpose to impact</li>
-<li style="border-top:1px solid var(--line);padding:11px 0;font-size:16px">Every field explained, with two examples</li>
-<li style="border-top:1px solid var(--line);padding:11px 0;font-size:16px">Three test questions and a self-check</li>
+<li style="border-top:1px solid var(--line);padding:11px 0;font-size:16px">Fünf Phasen, vom Zweck bis zur Wirkung</li>
+<li style="border-top:1px solid var(--line);padding:11px 0;font-size:16px">Jedes Feld erklärt, mit zwei Beispielen</li>
+<li style="border-top:1px solid var(--line);padding:11px 0;font-size:16px">Drei Testfragen und ein Selbstcheck</li>
 </ul>
-<a class="btn ink" href="https://whats-next-canvas.vercel.app/" style="align-self:flex-start;margin-top:12px">Download the canvas for free</a></div>
-<div class="card"><span class="mono">02 · Founding cohort</span><h3>Build your own AI coach in 8 weeks</h3>
-<p>Live online, in six steps: strategy, use cases, build, test, feedback and showcase. An AI transfer coach supports you between sessions.</p>
+<a class="btn ink" href="https://whats-next-canvas.vercel.app/" style="align-self:flex-start;margin-top:12px">Canvas kostenlos herunterladen</a></div>
+<div class="card"><span class="mono">02 · Erste Kohorte</span><h3>In 8 Wochen zum eigenen KI-Coach</h3>
+<p>Live online, in sechs Schritten: Strategie, Use Cases, Bauen, Testen, Feedback und Showcase. Ein KI-Transfercoach begleitet dich zwischen den Sessions.</p>
 <div class="rows" style="margin-top:6px">
-<div class="item"><span class="mono">Start</span><span>March 2027</span></div>
-<div class="item"><span class="mono">Places</span><span>12 to 16, by application</span></div>
-<div class="item"><span class="mono">Applications</span><span>Open on 11 January 2027</span></div>
-<div class="item"><span class="mono">Certificate</span><span>Certified AI Experience Designer</span></div>
+<div class="item"><span class="mono">Start</span><span>März 2027</span></div>
+<div class="item"><span class="mono">Plätze</span><span>12 bis 16, per Bewerbung</span></div>
+<div class="item"><span class="mono">Bewerbung</span><span>ab 11. Januar 2027</span></div>
+<div class="item"><span class="mono">Zertifikat</span><span>Certified AI Experience Designer</span></div>
 </div>
-<a class="more" href="https://whats-next-canvas.vercel.app/" style="margin-top:6px">Register your interest<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a></div>
+<a class="more" href="https://whats-next-canvas.vercel.app/" style="margin-top:6px">Interesse vormerken<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a></div>
 </div></div></section>
 <section class="sec soft"><div class="wrap stack g24">
-<span class="mono">My position</span>
-<p class="quote">Launches are easy. Adoption is hard. Design for the second.</p>
+<span class="mono">Meine Haltung</span>
+<p class="quote">Launchen ist leicht. Nutzung ist schwer. Ich gestalte für das Zweite.</p>
 </div></section>
 </div>
 
 <!-- ABOUT -->
 <div data-page="about">
 <section class="sec"><div class="wrap intro">
-<div class="stack g24"><span class="mono">About me</span><h1 style="font-size:clamp(36px,4.4vw,60px)">Hi, I'm Jule.</h1>
-<p class="lead">I'm an organizational psychologist, and I'm a little obsessed with one question: why do people know what to do differently, and then don't?</p>
-<p style="max-width:620px">That gap between insight and behavior is where I love to work. It's where good intentions get lost, where programs quietly fade, and where the right design can change how a whole team works. I bring science to it, a lot of curiosity and real joy in the moment something finally clicks for people.</p>
+<div class="stack g24"><span class="mono">Über mich</span><h1 style="font-size:clamp(36px,4.4vw,60px)">Hallo, ich bin Jule.</h1>
+<p class="lead">Ich bin Organisationspsychologin und ein bisschen besessen von einer Frage: Warum wissen Menschen, was sie anders machen sollten, und tun es dann doch nicht?</p>
+<p style="max-width:620px">In dieser Lücke zwischen Erkenntnis und Verhalten arbeite ich am liebsten. Dort gehen gute Vorsätze verloren, dort versanden Programme leise, und dort kann das richtige Design verändern, wie ein ganzes Team arbeitet. Ich bringe Wissenschaft mit, viel Neugier und echte Freude an dem Moment, in dem es bei Menschen endlich Klick macht.</p>
 </div>
-<figure class="shot"><img src="img/panel.jpg" alt="Jule Deges speaking on stage"></figure>
+<figure class="shot"><img src="img/panel.jpg" alt="Jule Deges auf der Bühne"></figure>
 </div></section>
 <section class="sec line"><div class="wrap stack g48">
-<div class="stack g16"><span class="mono">My story</span><h2>From people data to people in the room.</h2></div>
+<div class="stack g16"><span class="mono">Mein Weg</span><h2>Von People-Daten zu Menschen im Raum.</h2></div>
 <div class="three">
-<div class="card"><span class="mono">Where I started</span><h3>Seeing the gap</h3><p>At Aon, Kincentric and Glint/LinkedIn I helped large organizations listen to their people and assess their leaders. The data was rich. What happened afterwards often wasn't. That's when I knew which problem I wanted to work on.</p></div>
-<div class="card"><span class="mono">Where I went deep</span><h3>Coaching at scale</h3><p>At CoachHub I became Principal Behavioral Scientist, designing and evaluating large coaching programs and helping shape AI coaching from the inside. I learned what technology can do for learning, and where only people can make the difference.</p></div>
-<div class="card"><span class="mono">Where I am now</span><h3>Independent, on purpose</h3><p>Since 2024 I work independently from Verona, across the DACH region and beyond. I coach leaders and teams, design development that sticks, speak on stage and keep researching how nudges help learning last.</p></div>
+<div class="card"><span class="mono">Wo ich angefangen habe</span><h3>Die Lücke sehen</h3><p>Bei Aon, Kincentric und Glint/LinkedIn habe ich großen Organisationen geholfen, ihren Mitarbeitenden zuzuhören und ihre Führungskräfte einzuschätzen. Die Daten waren reichhaltig. Was danach passierte, oft nicht. Da wusste ich, an welchem Problem ich arbeiten will.</p></div>
+<div class="card"><span class="mono">Wo ich tief eingestiegen bin</span><h3>Coaching im großen Maßstab</h3><p>Bei CoachHub wurde ich Principal Behavioral Scientist, habe große Coaching-Programme gestaltet und evaluiert und KI-Coaching von innen mitgeprägt. Ich habe gelernt, was Technologie für das Lernen leisten kann und wo nur Menschen den Unterschied machen.</p></div>
+<div class="card"><span class="mono">Wo ich heute bin</span><h3>Bewusst unabhängig</h3><p>Seit 2024 arbeite ich unabhängig von Verona aus, im DACH-Raum und darüber hinaus. Ich coache Führungskräfte und Teams, gestalte Entwicklung, die bleibt, stehe auf der Bühne und forsche weiter dazu, wie Nudges Lernen nachhaltig machen.</p></div>
 </div>
 <div class="rows">
-<div class="item"><span class="mono">Studied</span><span>MSc Applied Positive Psychology &amp; Coaching Psychology, University of East London (Distinction). BSc Psychology, FernUniversität in Hagen.</span></div>
-<div class="item"><span class="mono">Coaching since</span><span>2018, with leaders and teams in organizations.</span></div>
-<div class="item"><span class="mono">Works in</span><span>German and English.</span></div>
+<div class="item"><span class="mono">Studium</span><span>MSc Applied Positive Psychology &amp; Coaching Psychology, University of East London (mit Auszeichnung). BSc Psychologie, FernUniversität in Hagen.</span></div>
+<div class="item"><span class="mono">Coaching seit</span><span>2018, mit Führungskräften und Teams in Organisationen.</span></div>
+<div class="item"><span class="mono">Sprachen</span><span>Deutsch und Englisch.</span></div>
 </div>
 </div></section>
 <section class="sec soft"><div class="wrap two">
-<div class="stack g16"><span class="mono">Research &amp; writing</span><h2>Rooted in science.</h2><p class="lead">Practice and research feed each other in my work.</p></div>
+<div class="stack g16"><span class="mono">Forschung &amp; Publikationen</span><h2>Wissenschaftlich fundiert.</h2><p class="lead">Praxis und Forschung befruchten sich in meiner Arbeit gegenseitig.</p></div>
 <div class="stack g32">
 <div class="rows">
-<div class="item"><span class="mono">2024 · Peer-reviewed</span><div><h3><a href="https://doi.org/10.1007/s41042-023-00140-3">Positive nudging</a></h3><p>Deges, Hughes &amp; Tee. International Journal of Applied Positive Psychology.</p></div></div>
-<div class="item"><span class="mono">2024 · Book chapter</span><div><h3 lang="de">KI und die Demokratisierung von Coaching</h3><p>Deges &amp; Harsch. Haufe.</p></div></div>
-<div class="item"><span class="mono">2023 · Book chapter</span><div><h3>Ethical decision-making frameworks</h3><p>Passmore &amp; Deges. Routledge.</p></div></div>
+<div class="item"><span class="mono">2024 · Peer-reviewed</span><div><h3 lang="en"><a href="https://doi.org/10.1007/s41042-023-00140-3">Positive nudging</a></h3><p>Deges, Hughes &amp; Tee. International Journal of Applied Positive Psychology.</p></div></div>
+<div class="item"><span class="mono">2024 · Buchkapitel</span><div><h3 lang="de">KI und die Demokratisierung von Coaching</h3><p>Deges &amp; Harsch. Haufe.</p></div></div>
+<div class="item"><span class="mono">2023 · Buchkapitel</span><div><h3 lang="en">Ethical decision-making frameworks</h3><p>Passmore &amp; Deges. Routledge.</p></div></div>
 </div>
-<div class="stack g16"><span class="mono">Featured in</span><div class="press"><img src="img/m-handelsblatt.png" alt="Handelsblatt"><img src="img/m-personalwirtschaft.png" alt="Personalwirtschaft"><img src="img/m-businessinsider.png" alt="Business Insider" class="tall"><img src="img/m-hrcom.png" alt="HR.com" class="tall"></div></div>
+<div class="stack g16"><span class="mono">Bekannt aus</span><div class="press"><img src="img/m-handelsblatt.png" alt="Handelsblatt"><img src="img/m-personalwirtschaft.png" alt="Personalwirtschaft"><img src="img/m-businessinsider.png" alt="Business Insider" class="tall"><img src="img/m-hrcom.png" alt="HR.com" class="tall"></div></div>
 </div>
 </div></section>
 </div>
@@ -460,9 +471,9 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <!-- IMPRINT -->
 <div data-page="imprint">
 <section class="sec"><div class="wrap stack g24">
-<span class="mono">Legal notice</span>
+<span class="mono">Rechtliches</span>
 <h1 style="font-size:clamp(36px,4.4vw,60px)">Impressum</h1>
-<div class="legal" lang="de">
+<div class="legal">
 <h2>Angaben gemäß § 5 DDG</h2>
 <p>Jule Deges<br>Psychologin (M.Sc.)<br>Leykestraße 3<br>12052 Berlin<br>Deutschland</p>
 <h2>Kontakt</h2>
@@ -480,41 +491,41 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <!-- PRIVACY -->
 <div data-page="privacy">
 <section class="sec"><div class="wrap stack g24">
-<span class="mono">Privacy policy</span>
-<h1 style="font-size:clamp(36px,4.4vw,60px)">Privacy</h1>
+<span class="mono">Datenschutz</span>
+<h1 style="font-size:clamp(36px,4.4vw,60px)">Datenschutzerklärung</h1>
 <div class="legal">
-<p>This policy explains which personal data is processed when you visit this website, and why. Status: 1 December 2026.</p>
+<p>Diese Erklärung beschreibt, welche personenbezogenen Daten beim Besuch dieser Website verarbeitet werden und warum. Stand: 1. Dezember 2026.</p>
 
-<h2>1. Who is responsible</h2>
-<p>Jule Deges, Leykestraße 3, 12052 Berlin, Germany. E-mail: jule@juledeges.com. Phone: +49 1575 3298112.</p>
+<h2>1. Verantwortliche</h2>
+<p>Jule Deges, Leykestraße 3, 12052 Berlin, Deutschland. E-Mail: jule@juledeges.com. Telefon: +49 1575 3298112.</p>
 
-<h2>2. Hosting and server log files</h2>
-<p>This website is hosted on GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you open a page, GitHub processes technical data such as your IP address, date and time of the request and your browser, in order to deliver the website and keep it secure. Legal basis: Art. 6(1)(f) GDPR (legitimate interest in a secure, working website). Details: GitHub's privacy statement at docs.github.com/site-policy/privacy-policies/github-general-privacy-statement.</p>
-<p>GitHub is certified under the EU-U.S. Data Privacy Framework, which covers the transfer of data to the USA (Art. 45 GDPR). The domain juledeges.com is registered with GoDaddy.</p>
+<h2>2. Hosting und Server-Logfiles</h2>
+<p>Diese Website wird bei GitHub Pages gehostet, einem Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf einer Seite verarbeitet GitHub technische Daten wie deine IP-Adresse, Datum und Uhrzeit des Abrufs und deinen Browser, um die Website auszuliefern und sicher zu betreiben. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren, funktionierenden Website). Details: Datenschutzerklärung von GitHub unter docs.github.com/site-policy/privacy-policies/github-general-privacy-statement.</p>
+<p>GitHub ist unter dem EU-U.S. Data Privacy Framework zertifiziert, das die Übermittlung von Daten in die USA abdeckt (Art. 45 DSGVO). Die Domain juledeges.com ist bei GoDaddy registriert.</p>
 
-<h2>3. No cookies, no tracking</h2>
-<p>This website sets no cookies and uses no analytics or tracking tools. Fonts, images and the video are served from this website's own server; no data is sent to third parties when they load. The only external content is the contact form (see section 4).</p>
+<h2>3. Keine Cookies, kein Tracking</h2>
+<p>Diese Website setzt keine Cookies und nutzt keine Analyse- oder Tracking-Tools. Schriften, Bilder und das Video werden vom eigenen Server dieser Website geladen; dabei werden keine Daten an Dritte übermittelt. Einziger externer Inhalt ist das Kontaktformular (siehe Abschnitt 4).</p>
 
-<h2>4. Contact form</h2>
-<p>If you use the contact form, the data you enter (name, e-mail address and your message) is processed to answer your request. The form is provided by Brevo (Sendinblue SAS, 17 rue Salneuve, 75017 Paris, France), which processes the data on my behalf under a data processing agreement. When you open the contact page, the form's stylesheet and script are loaded from Brevo's servers, which receive your IP address and browser information for that purpose.</p>
-<p>Legal basis: Art. 6(1)(b) GDPR (steps prior to a contract) and Art. 6(1)(f) GDPR (answering your request). I delete the data once your request has been dealt with, unless statutory retention periods apply.</p>
+<h2>4. Kontaktformular</h2>
+<p>Wenn du das Kontaktformular nutzt, werden deine Angaben (Name, E-Mail-Adresse und deine Nachricht) verarbeitet, um deine Anfrage zu beantworten. Das Formular wird von Brevo bereitgestellt (Sendinblue SAS, 17 rue Salneuve, 75017 Paris, Frankreich), das die Daten in meinem Auftrag auf Grundlage eines Auftragsverarbeitungsvertrags verarbeitet. Beim Öffnen der Kontaktseite werden Stylesheet und Skript des Formulars von Servern von Brevo geladen, die dafür deine IP-Adresse und Browserinformationen erhalten.</p>
+<p>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen) und Art. 6 Abs. 1 lit. f DSGVO (Beantwortung deiner Anfrage). Ich lösche die Daten, sobald deine Anfrage erledigt ist, sofern keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
 
-<h2>5. Contact by e-mail or phone</h2>
-<p>If you contact me directly, I process your details to handle your request. Legal basis: Art. 6(1)(b) and (f) GDPR.</p>
+<h2>5. Kontakt per E-Mail oder Telefon</h2>
+<p>Wenn du mich direkt kontaktierst, verarbeite ich deine Angaben, um deine Anfrage zu bearbeiten. Rechtsgrundlage: Art. 6 Abs. 1 lit. b und f DSGVO.</p>
 
-<h2>6. Booking an intro call</h2>
-<p>The button "Book a 30 min intro call" leads to a booking page of Google Calendar. Only when you click it, you leave this website, and Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland, processes the data you enter there (such as name, e-mail address and the time you choose). Data may be transferred to Google LLC in the USA, which is certified under the EU-U.S. Data Privacy Framework. Legal basis: Art. 6(1)(b) GDPR. Details: Google's privacy policy at policies.google.com/privacy.</p>
+<h2>6. Buchung eines Kennenlerngesprächs</h2>
+<p>Der Button „30 Min. Kennenlernen buchen“ führt zu einer Buchungsseite von Google Kalender. Erst wenn du ihn anklickst, verlässt du diese Website, und Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, verarbeitet die Daten, die du dort eingibst (etwa Name, E-Mail-Adresse und den gewählten Termin). Dabei können Daten an Google LLC in den USA übermittelt werden, die unter dem EU-U.S. Data Privacy Framework zertifiziert ist. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO. Details: Datenschutzerklärung von Google unter policies.google.com/privacy.</p>
 
-<h2>7. Links to LinkedIn and the Academy page</h2>
-<p>This website links to my LinkedIn profile and to the separate Academy landing page (whats-next-canvas.vercel.app) with plain links. No data is sent to these sites unless you click a link; what happens there is described in their own privacy policies.</p>
+<h2>7. Links zu LinkedIn und zur Academy-Seite</h2>
+<p>Diese Website verlinkt mit einfachen Links auf mein LinkedIn-Profil und auf die separate Academy-Landingpage (whats-next-canvas.vercel.app). An diese Seiten werden erst Daten übermittelt, wenn du einen Link anklickst; was dort geschieht, beschreiben deren eigene Datenschutzerklärungen.</p>
 
-<h2>8. Your rights</h2>
-<p>You have the right to access your data (Art. 15 GDPR), to have it corrected (Art. 16) or deleted (Art. 17), to restrict its processing (Art. 18), to receive it in a portable format (Art. 20) and to withdraw any consent at any time with effect for the future (Art. 7(3)).</p>
-<p><strong>Right to object:</strong> Where processing is based on Art. 6(1)(f) GDPR, you can object to it at any time on grounds relating to your particular situation (Art. 21 GDPR).</p>
-<p>You also have the right to lodge a complaint with a data protection authority, for example the Berlin Commissioner for Data Protection and Freedom of Information (Berliner Beauftragte für Datenschutz und Informationsfreiheit).</p>
+<h2>8. Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20) sowie das Recht, eine Einwilligung jederzeit mit Wirkung für die Zukunft zu widerrufen (Art. 7 Abs. 3).</p>
+<p><strong>Widerspruchsrecht:</strong> Soweit die Verarbeitung auf Art. 6 Abs. 1 lit. f DSGVO beruht, kannst du ihr jederzeit aus Gründen, die sich aus deiner besonderen Situation ergeben, widersprechen (Art. 21 DSGVO).</p>
+<p>Außerdem hast du das Recht, dich bei einer Datenschutzaufsichtsbehörde zu beschweren, zum Beispiel bei der Berliner Beauftragten für Datenschutz und Informationsfreiheit.</p>
 
-<h2>9. Encryption</h2>
-<p>This website uses SSL/TLS encryption. You can recognise an encrypted connection by "https://" in your browser's address bar.</p>
+<h2>9. Verschlüsselung</h2>
+<p>Diese Website nutzt SSL-/TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennst du an „https://“ in der Adresszeile deines Browsers.</p>
 </div>
 </div></section>
 </div>
@@ -522,19 +533,19 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <!-- CONTACT -->
 <div data-page="contact">
 <section class="sec"><div class="wrap two">
-<div class="stack g24"><span class="mono">Contact</span><h1 style="font-size:clamp(36px,4.4vw,60px)">Let's talk.</h1><p class="lead">Tell me how I can help.</p></div>
+<div class="stack g24"><span class="mono">Kontakt</span><h1 style="font-size:clamp(36px,4.4vw,60px)">Lass uns sprechen.</h1><p class="lead">Erzähl mir, wobei ich helfen kann.</p></div>
 <div class="sib-form brevo-lt">
 <div id="sib-form-container" class="sib-form-container">
-<div id="error-message" role="alert" aria-atomic="true" class="sib-form-message-panel"><div class="sib-form-message-panel__text sib-form-message-panel__text--center"><span class="sib-form-message-panel__inner-text">Your message could not be sent. Please try again.</span></div></div>
-<div id="success-message" role="status" aria-atomic="true" class="sib-form-message-panel"><div class="sib-form-message-panel__text sib-form-message-panel__text--center"><span class="sib-form-message-panel__inner-text">Thanks! Your message is on its way. I&#39;ll get back to you soon.</span></div></div>
+<div id="error-message" role="alert" aria-atomic="true" class="sib-form-message-panel"><div class="sib-form-message-panel__text sib-form-message-panel__text--center"><span class="sib-form-message-panel__inner-text">Deine Nachricht konnte nicht gesendet werden. Bitte versuch es noch einmal.</span></div></div>
+<div id="success-message" role="status" aria-atomic="true" class="sib-form-message-panel"><div class="sib-form-message-panel__text sib-form-message-panel__text--center"><span class="sib-form-message-panel__inner-text">Danke! Deine Nachricht ist unterwegs. Ich melde mich bald bei dir.</span></div></div>
 <div id="sib-container" class="sib-container--large sib-container--vertical">
 <form id="sib-form" method="POST" action="https://83ba2e58.sibforms.com/serve/MUIFAChOdM6StWHc0SPx8borWNzwh7QQBzhTUylv2SpEl1bIasIJXxgH1009DbUyOfJt3_Adj57tlAaLQuIAPOBdj9FwwKMSodcYZXwhccHdry0RXnL94E-W_MWFmwWwp0QzUt1hDg0Kx4JlYVRgajGJr9iuVnpfEEFvSxs8yiU3-z7XLkTEGxpKEfu82aAoJAwiAg89g75cR9Tl4A==" data-type="subscription">
 <div class="sib-input sib-form-block"><div class="form__entry entry_block"><div class="form__label-row"><label class="entry__label" for="FIRSTNAME" data-required="*">Name</label><div class="entry__field"><input class="input" maxlength="200" type="text" id="FIRSTNAME" name="FIRSTNAME" autocomplete="given-name" data-required="true" required></div></div><div id="sib-field-lt-1-error" class="entry__error entry__error--primary"></div></div></div>
-<div class="sib-input sib-form-block"><div class="form__entry entry_block"><div class="form__label-row"><label class="entry__label" for="EMAIL" data-required="*">Work email</label><div class="entry__field"><input class="input" type="email" id="EMAIL" name="EMAIL" autocomplete="email" value="" data-required="true" required></div></div><div id="sib-field-lt-2-error" class="entry__error entry__error--primary"></div></div></div>
-<div class="sib-input sib-form-block"><div class="form__entry entry_block"><div class="form__label-row"><label class="entry__label" for="MESSAGE" data-required="*">What&#39;s on your mind?</label><div class="entry__field"><textarea rows="5" class="input" maxlength="500" id="MESSAGE" name="MESSAGE" autocomplete="off" data-required="true" required placeholder="A change that won&#39;t stick, an event you&#39;re planning, an idea you&#39;d like to test…"></textarea></div></div><div id="sib-field-lt-3-error" class="entry__error entry__error--primary"></div></div></div>
-<div class="sib-form-block"><button class="sib-form-block__button sib-form-block__button-with-loader btn ink" form="sib-form" type="submit"><svg class="icon clickable__icon progress-indicator__icon sib-hide-loader-icon" viewBox="0 0 512 512" aria-hidden="true"><path d="M460.116 373.846l-20.823-12.022c-5.541-3.199-7.54-10.159-4.663-15.874 30.137-59.886 28.343-131.652-5.386-189.946-33.641-58.394-94.896-95.833-161.827-99.676C261.028 55.961 256 50.751 256 44.352V20.309c0-6.904 5.808-12.337 12.703-11.982 83.556 4.306 160.163 50.864 202.11 123.677 42.063 72.696 44.079 162.316 6.031 236.832-3.14 6.148-10.75 8.461-16.728 5.01z"/></svg>Send</button></div>
+<div class="sib-input sib-form-block"><div class="form__entry entry_block"><div class="form__label-row"><label class="entry__label" for="EMAIL" data-required="*">Geschäftliche E-Mail</label><div class="entry__field"><input class="input" type="email" id="EMAIL" name="EMAIL" autocomplete="email" value="" data-required="true" required></div></div><div id="sib-field-lt-2-error" class="entry__error entry__error--primary"></div></div></div>
+<div class="sib-input sib-form-block"><div class="form__entry entry_block"><div class="form__label-row"><label class="entry__label" for="MESSAGE" data-required="*">Worum geht es dir?</label><div class="entry__field"><textarea rows="5" class="input" maxlength="500" id="MESSAGE" name="MESSAGE" autocomplete="off" data-required="true" required placeholder="Eine Veränderung, die nicht hält, ein Event, das du planst, eine Idee, die du testen möchtest …"></textarea></div></div><div id="sib-field-lt-3-error" class="entry__error entry__error--primary"></div></div></div>
+<div class="sib-form-block"><button class="sib-form-block__button sib-form-block__button-with-loader btn ink" form="sib-form" type="submit"><svg class="icon clickable__icon progress-indicator__icon sib-hide-loader-icon" viewBox="0 0 512 512" aria-hidden="true"><path d="M460.116 373.846l-20.823-12.022c-5.541-3.199-7.54-10.159-4.663-15.874 30.137-59.886 28.343-131.652-5.386-189.946-33.641-58.394-94.896-95.833-161.827-99.676C261.028 55.961 256 50.751 256 44.352V20.309c0-6.904 5.808-12.337 12.703-11.982 83.556 4.306 160.163 50.864 202.11 123.677 42.063 72.696 44.079 162.316 6.031 236.832-3.14 6.148-10.75 8.461-16.728 5.01z"/></svg>Senden</button></div>
 <input type="text" name="email_address_check" value="" class="input--hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
-<input type="hidden" name="locale" value="en">
+<input type="hidden" name="locale" value="de">
 </form>
 </div>
 </div>
@@ -544,22 +555,22 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 
 </main>
 
-<section class="trusted" aria-label="Trusted by"><div class="wrap">
-<span class="mono">Trusted by · a selection of clients</span>
+<section class="trusted" aria-label="Kund:innen"><div class="wrap">
+<span class="mono">Eine Auswahl meiner Kund:innen</span>
 <div class="logos">
 <img src="img/c-toyota.png" alt="Toyota"><img src="img/c-lufthansa.png" alt="Lufthansa"><img src="img/c-bosch.png" alt="Bosch"><img src="img/c-heineken.png" alt="Heineken"><img class="sq" src="img/c-dm.png" alt="dm"><img class="sq" src="img/c-vw.png" alt="Volkswagen"><img src="img/c-eon.png" alt="E.ON"><img class="sq" src="img/c-bvg.png" alt="BVG">
 </div>
 </div></section>
 
 <section class="cta" id="cta-band"><div class="wrap stack g24" style="align-items:flex-start">
-<h2>You invest in your people. Let's make it show in how work gets done.</h2>
-<a class="more" href="#contact">Let's talk<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+<h2>Du investierst in deine Leute. Lass uns dafür sorgen, dass man es im Arbeitsalltag sieht.</h2>
+<a class="more" href="#contact">Lass uns sprechen<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
 </div></section>
 
 <footer><div class="wrap"><div class="in">
 <div class="flogo"><svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><circle cx="18" cy="22" r="14" fill="none" stroke="#fff" stroke-width="1.6"></circle><circle cx="31" cy="9" r="3" fill="#C98A62"></circle></svg><span>Jule Deges</span></div>
-<nav aria-label="Footer"><a href="#coaching">Individual &amp; Team Coaching</a><a href="#speaking">Moderation &amp; Speaking</a><a href="#ai-learning-design">AI in HR, Learning &amp; Coaching</a><a href="#about">About me</a><a href="#contact">Let's talk</a></nav>
-<span class="mono">© 2026 Jule Deges · <a href="https://www.linkedin.com/in/jule-deges">LinkedIn</a> · <a href="#imprint">Impressum</a> · <a href="#privacy">Privacy</a></span>
+<nav aria-label="Footer"><a href="#coaching">Einzel- &amp; Teamcoaching</a><a href="#speaking">Moderation &amp; Keynotes</a><a href="#ai-learning-design">KI in HR, Lernen &amp; Coaching</a><a href="#about">Über mich</a><a href="#contact">Lass uns sprechen</a></nav>
+<span class="mono">© 2026 Jule Deges · <a href="https://www.linkedin.com/in/jule-deges">LinkedIn</a> · <a href="#imprint">Impressum</a> · <a href="#privacy">Datenschutz</a></span>
 </div></div></footer>
 
 <script>
@@ -573,7 +584,7 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
   function filmSync(){
     if(!film)return;
     if(onHome&&!filmOff){var pr=film.play();if(pr&&pr.catch)pr.catch(function(){});}else{film.pause();}
-    if(filmBtn){filmBtn.classList.toggle('paused',filmOff);filmBtn.setAttribute('aria-label',filmOff?'Play video':'Pause video');}
+    if(filmBtn){filmBtn.classList.toggle('paused',filmOff);filmBtn.setAttribute('aria-label',filmOff?'Video abspielen':'Video pausieren');}
   }
   if(film&&reduce)film.removeAttribute('autoplay');
   if(filmBtn)filmBtn.addEventListener('click',function(){filmOff=!filmOff;filmSync();});
@@ -593,6 +604,7 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
     if(anchor){var el=document.getElementById(anchor);if(el)el.scrollIntoView();}else{window.scrollTo(0,0);}
   }
   window.addEventListener('hashchange',show);show();
+  [].forEach.call(document.querySelectorAll('.lang a[data-base]'),function(a){a.addEventListener('click',function(){a.href=a.getAttribute('data-base')+location.hash;});});
   var model=document.getElementById('model');
   if(model){
     var ways=[].slice.call(model.querySelectorAll('.way')), dots=[].slice.call(model.querySelectorAll('.dot'));
@@ -620,11 +632,11 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 </script>
 <script>
   window.REQUIRED_CODE_ERROR_MESSAGE = 'Please choose a country code';
-  window.LOCALE = 'en';
-  window.EMAIL_INVALID_MESSAGE = window.SMS_INVALID_MESSAGE = "Please check this entry and try again.";
-  window.REQUIRED_ERROR_MESSAGE = "This field cannot be left blank.";
-  window.GENERIC_INVALID_MESSAGE = "Please check this entry and try again.";
-  window.INVALID_NUMBER = "Please check this entry and try again.";
+  window.LOCALE = 'de';
+  window.EMAIL_INVALID_MESSAGE = window.SMS_INVALID_MESSAGE = "Bitte prüfe diese Eingabe und versuch es noch einmal.";
+  window.REQUIRED_ERROR_MESSAGE = "Dieses Feld darf nicht leer sein.";
+  window.GENERIC_INVALID_MESSAGE = "Bitte prüfe diese Eingabe und versuch es noch einmal.";
+  window.INVALID_NUMBER = "Bitte prüfe diese Eingabe und versuch es noch einmal.";
   window.INVALID_DATE = "Please enter a valid date";
   window.REQUIRED_MULTISELECT_MESSAGE = 'Please select at least 1 option';
   window.translation = { common: { selectedList: '{quantity} list selected', selectedLists: '{quantity} lists selected', selectedOption: '{quantity} selected', selectedOptions: '{quantity} selected' } };
