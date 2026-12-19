@@ -208,7 +208,7 @@ DE = [
  ('aria-label="Trusted by"', 'aria-label="Kund:innen"'),
  ('Trusted by · a selection of clients', 'Eine Auswahl meiner Kund:innen'),
  ("You invest in your people. Let's make it show in how work gets done.",
-  'Du investierst in deine Leute. Lass uns dafür sorgen, dass man es im Arbeitsalltag sieht.'),
+  'Was du in Menschen investierst, soll im Arbeitsalltag ankommen.'),
  ('<a href="#privacy">Privacy</a>', '<a href="#privacy">Datenschutz</a>'),
  ("'Play video':'Pause video'", "'Video abspielen':'Video pausieren'"),
  ('aria-label="Pause video"', 'aria-label="Video pausieren"'),
