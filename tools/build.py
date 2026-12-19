@@ -12,10 +12,8 @@ SRC = (ROOT / 'src' / 'site.html').read_text(encoding='utf-8')
 
 # English source text -> German text. Longest strings are replaced first.
 DE = [
- ('Jule Deges, organizational psychologist. Coaching, moderation and speaking, and AI in HR, learning and coaching, grounded in behavioral science.',
-  'Jule Deges, Organisationspsychologin. Coaching, Keynotes und Moderation sowie KI für HR &amp; L&amp;D, fundiert in Verhaltenswissenschaft.'),
- ('Jule Deges · Organizational psychologist &amp; coach',
-  'Jule Deges · Organisationspsychologin &amp; Coach'),
+ ('Behavioral Scientist | Executive &amp; Team Coach | Helping HR &amp; L&amp;D build AI coaches and learning agents people actually use | Speaker &amp; Moderator',
+  'Verhaltenswissenschaftlerin | Executive &amp; Team Coach | Ich helfe HR &amp; L&amp;D, KI-Coaches und Lernagenten zu bauen, die Menschen wirklich nutzen | Speakerin &amp; Moderatorin'),
  ('aria-label="Jule Deges, home"',
   'aria-label="Jule Deges, Startseite"'),
  ('Book a 30 min intro call',
@@ -365,7 +363,7 @@ DOTS = {
 def finish(html, lang):
     for k, v in zip(('dotA', 'dotB', 'dotC'), DOTS[lang]):
         html = html.replace('{{%s}}' % k, v)
-    html = html.replace('{{LANG}}', lang)
+    html = html.replace('{{LANG}}', lang).replace('{{OGLOCALE}}', 'de_DE' if lang == 'de' else 'en_US')
     if lang == 'de':
         sw = '<div class="lang" aria-label="Sprache"><a aria-current="true" lang="de">DE</a><span aria-hidden="true">/</span><a href="en/" data-base="en/" lang="en" hreflang="en">EN</a></div>'
     else:
