@@ -91,6 +91,9 @@ nav.main a[aria-current="page"]::after{opacity:1;background:var(--dot);transform
 @keyframes lift{from{transform:translate(-10px,10px) scale(.7)}to{transform:none}}
 .me img{position:absolute;left:8%;top:8%;width:84%;height:84%;border-radius:50%;object-fit:cover;object-position:50% 30%}
 .hero .dim{color:var(--grey)}
+.arrows{list-style:none;padding:0;margin:0}
+.arrows li{position:relative;padding-left:1.5em}
+.arrows li::before{content:"→";position:absolute;left:0;color:var(--green)}
 .intro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px 72px;align-items:start}
 .shot{width:clamp(220px,28vw,340px)}
 .shot img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:33% 50%}
@@ -262,7 +265,8 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <div class="stack g24" style="align-items:flex-start">
 <p class="hi">Hi there, I'm Jule.</p>
 <h1><span class="dim">Insight is easy.</span><br>Behavior change<br>is hard.</h1>
-<p class="lead">And it's my favorite problem. I'm an organizational psychologist, and I help companies make change stick: start with what the business needs, design for how people really learn, and measure what actually shifts.</p>
+<div class="stack g8"><p class="lead">And it's my favorite problem. My work as an organizational psychologist sits in that gap:</p>
+<ul class="arrows lead"><li>Start with the business</li><li>Design for how people really learn and change</li><li>Measure what shifts</li></ul></div>
 <div class="row"><a class="more down" href="#offers">See how I help<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"></path></svg></a></div>
 </div>
 <figure class="me"><svg viewBox="0 0 400 400" aria-hidden="true"><circle class="me-ring" cx="200" cy="200" r="188"></circle><circle class="me-dot" cx="343" cy="57" r="11"></circle></svg><img src="img/portrait.jpg" alt="Portrait of Jule Deges"></figure>
@@ -325,7 +329,7 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <div class="stack g24">
 <span class="mono">The challenge</span>
 <h2>Companies invest in their people. Little of it changes how work gets done.</h2>
-<p class="lead">What it takes: start with the business, design for how people really learn and change, and measure what shifts.</p>
+<p class="lead">And with AI, the same pattern is repeating.</p>
 </div>
 <div class="rows">
 <div class="item solo"><div><h3>Built far from the business</h3><p>Programs start from trends, catalogs or new tools, not from the outcome the business needs.</p></div></div>

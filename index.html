@@ -91,6 +91,9 @@ nav.main a[aria-current="page"]::after{opacity:1;background:var(--dot);transform
 @keyframes lift{from{transform:translate(-10px,10px) scale(.7)}to{transform:none}}
 .me img{position:absolute;left:8%;top:8%;width:84%;height:84%;border-radius:50%;object-fit:cover;object-position:50% 30%}
 .hero .dim{color:var(--grey)}
+.arrows{list-style:none;padding:0;margin:0}
+.arrows li{position:relative;padding-left:1.5em}
+.arrows li::before{content:"→";position:absolute;left:0;color:var(--green)}
 .intro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px 72px;align-items:start}
 .shot{width:clamp(220px,28vw,340px)}
 .shot img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:33% 50%}
@@ -262,7 +265,8 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <div class="stack g24" style="align-items:flex-start">
 <p class="hi">Hallo, ich bin Jule.</p>
 <h1><span class="dim">Einsicht ist leicht.</span><br>Verhaltensänderung<br>ist schwer.</h1>
-<p class="lead">Und genau das ist mein Lieblingsproblem. Als Organisationspsychologin sorge ich dafür, dass Veränderung im Alltag ankommt. So startet Entwicklung bei dem, was dein Unternehmen wirklich braucht. Sie passt dazu, wie deine Leute tatsächlich lernen. Und du siehst, was sich am Ende verändert.</p>
+<div class="stack g8"><p class="lead">Und genau das ist mein Lieblingsproblem. Meine Arbeit als Organisationspsychologin setzt in dieser Lücke an:</p>
+<ul class="arrows lead"><li>Beim Geschäft starten</li><li>So gestalten, wie Menschen wirklich lernen und sich verändern</li><li>Messen, was sich bewegt</li></ul></div>
 <div class="row"><a class="more down" href="#offers">So helfe ich<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"></path></svg></a></div>
 </div>
 <figure class="me"><svg viewBox="0 0 400 400" aria-hidden="true"><circle class="me-ring" cx="200" cy="200" r="188"></circle><circle class="me-dot" cx="343" cy="57" r="11"></circle></svg><img src="img/portrait.jpg" alt="Porträt von Jule Deges"></figure>
@@ -325,7 +329,7 @@ footer .mono a{font-size:inherit;padding:0;color:inherit;text-decoration:underli
 <div class="stack g24">
 <span class="mono">Die Herausforderung</span>
 <h2>Unternehmen investieren viel in ihre Leute. Im Arbeitsalltag kommt davon wenig an.</h2>
-<p class="lead">Was es braucht? Beim Geschäft anfangen. So gestalten, wie Menschen wirklich lernen. Und messen, was sich tatsächlich bewegt.</p>
+<p class="lead">Und mit KI wiederholt sich gerade dasselbe Muster.</p>
 </div>
 <div class="rows">
 <div class="item solo"><div><h3>Am Geschäft vorbei geplant</h3><p>Programme entstehen aus Trends, Katalogen oder dem neuesten Tool. Nicht aus dem, was das Unternehmen erreichen will.</p></div></div>
